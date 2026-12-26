@@ -1,0 +1,115 @@
+
+/* =================================
+   HERO MOTION SYSTEM
+================================= */
+
+/* 1. Portrait floating */
+
+.hero-portrait {
+  animation: portrait-float 6s ease-in-out infinite;
+}
+
+@keyframes portrait-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+/* 2. Circuit light flow */
+
+.circuit-paths path {
+  stroke-dasharray: 7 15;
+  animation: circuit-flow 12s linear infinite,
+             circuit-glow 5s ease-in-out infinite alternate;
+}
+
+.circuit-paths path:nth-child(2) {
+  animation-duration: 15s, 6s;
+  animation-delay: -4s, 1s;
+}
+
+.circuit-paths path:nth-child(3) {
+  animation-duration: 18s, 7s;
+  animation-delay: -8s, 2s;
+}
+
+.circuit-paths path:nth-child(4) {
+  animation-duration: 14s, 5s;
+  animation-delay: -3s, 0s;
+}
+
+@keyframes circuit-flow {
+  from {
+    stroke-dashoffset: 0;
+  }
+
+  to {
+    stroke-dashoffset: -220;
+  }
+}
+
+@keyframes circuit-glow {
+  from {
+    opacity: 0.35;
+  }
+
+  to {
+    opacity: 0.9;
+  }
+}
+
+/* 3. Circuit nodes */
+
+.circuit-node {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: node-pulse 3s ease-in-out infinite;
+}
+
+.circuit-node:nth-child(2n) {
+  animation-delay: 1.5s;
+}
+
+@keyframes node-pulse {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(0.85);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+/* 4. Background orbit */
+
+.hero-orbit {
+  transform-origin: center;
+  animation: orbit-breathe 12s ease-in-out infinite alternate;
+}
+
+@keyframes orbit-breathe {
+  from {
+    transform: scale(0.98) rotate(-2deg);
+  }
+
+  to {
+    transform: scale(1.02) rotate(2deg);
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-portrait,
+  .circuit-paths path,
+  .circuit-node,
+  .hero-orbit {
+    animation: none !important;
+  }
+}

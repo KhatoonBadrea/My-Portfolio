@@ -1,0 +1,85 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 8 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+7 0 obj
+<< /Length 2231 >>
+stream
+q 0.992 0.988 0.976 rg 0 0 595 842 re f Q
+q 0.804 0.882 0.886 RG 1.2 w 36 36 523 770 re S Q
+q 0.522 0.808 0.820 rg 36 801 96 5 re f Q
+BT /F1 11 Tf 0.290 0.600 0.620 rg 1 0 0 1 72 730 Tm (PLACEHOLDER FILE) Tj ET
+BT /F1 30 Tf 0.090 0.170 0.230 rg 1 0 0 1 72 680 Tm (Certificate Placeholder 01) Tj ET
+BT /F2 13 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 650 Tm (Issuing Organization  ∑  Year) Tj ET
+BT /F2 12 Tf 0.090 0.170 0.230 rg 1 0 0 1 72 590 Tm (This is a placeholder PDF used to demonstrate the certificate viewer.) Tj ET
+BT /F2 12 Tf 0.090 0.170 0.230 rg 1 0 0 1 72 570 Tm (Replace this file inside src/assets/certificates/ with your original) Tj ET
+BT /F2 12 Tf 0.090 0.170 0.230 rg 1 0 0 1 72 550 Tm (certificate PDF, then update the matching entry in the certificates data file.) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 500 Tm (File: src/assets/certificates/certificate-placeholder-01.pdf) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 480 Tm (No real certificate or credential is represented by this document.) Tj ET
+BT /F1 11 Tf 0.090 0.170 0.230 rg 1 0 0 1 72 430 Tm (About this placeholder) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 410 Tm (This PDF exists only to demonstrate the certificate viewer in the portfolio.) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 394 Tm (It is not an issued certificate, credential, or record of completion.) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 378 Tm (Replace this file with your original certificate PDF, then update the matching) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 362 Tm (entry in src/components/sections/Certificates/certificates.data.js.) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 330 Tm (The viewer embeds the file with the browser's native PDF support.) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 314 Tm (Closing the viewer returns focus to the View Certificate control.) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 298 Tm (Escape, clicking outside, and the close button all dismiss the viewer.) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 282 Tm (The Open PDF in New Tab link offers a fallback for smaller screens.) Tj ET
+BT /F2 9 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 80 Tm (Page 1 of 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Length 1761 >>
+stream
+q 0.992 0.988 0.976 rg 0 0 595 842 re f Q
+q 0.804 0.882 0.886 RG 1.2 w 36 36 523 770 re S Q
+q 0.522 0.808 0.820 rg 36 801 96 5 re f Q
+BT /F1 11 Tf 0.290 0.600 0.620 rg 1 0 0 1 72 730 Tm (PLACEHOLDER FILE) Tj ET
+BT /F1 24 Tf 0.090 0.170 0.230 rg 1 0 0 1 72 684 Tm (Certificate Placeholder 01) Tj ET
+BT /F1 15 Tf 0.090 0.170 0.230 rg 1 0 0 1 72 642 Tm (Second page) Tj ET
+BT /F2 12 Tf 0.090 0.170 0.230 rg 1 0 0 1 72 606 Tm (Use this page to check page navigation and scrolling inside the embedded PDF viewer.) Tj ET
+BT /F2 12 Tf 0.090 0.170 0.230 rg 1 0 0 1 72 586 Tm (The modal uses a native iframe, so browser PDF controls such as zoom,) Tj ET
+BT /F2 12 Tf 0.090 0.170 0.230 rg 1 0 0 1 72 566 Tm (page navigation, and download remain available while reading.) Tj ET
+BT /F2 12 Tf 0.090 0.170 0.230 rg 1 0 0 1 72 536 Tm (On small screens, use the "Open PDF in New Tab" link as a fallback.) Tj ET
+BT /F1 11 Tf 0.090 0.170 0.230 rg 1 0 0 1 72 486 Tm (Viewer checklist) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 466 Tm (Open from the card's View Certificate control.) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 450 Tm (Confirm the PDF stays scrollable inside the modal.) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 434 Tm (Close using Escape, the close button, or a click on the backdrop.) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 418 Tm (Confirm focus returns to the control that opened the viewer.) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 402 Tm (Use Open PDF in New Tab when native embedding is unavailable.) Tj ET
+BT /F2 10 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 370 Tm (Placeholder text is intentionally generic and contains no personal data.) Tj ET
+BT /F2 9 Tf 0.420 0.500 0.540 rg 1 0 0 1 72 80 Tm (Page 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000263 00000 n 
+0000000399 00000 n 
+0000000474 00000 n 
+0000000544 00000 n 
+0000002827 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+4640
+%%EOF
