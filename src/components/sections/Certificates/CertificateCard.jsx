@@ -1,12 +1,28 @@
-export default function CertificateCard({ certificate, onView }) {
-  const { title, organization, issueDate, description, certificateUrl } =
-    certificate;
+export default function CertificateCard({ certificate }) {
+  const {
+    title,
+    organization,
+    organizationLogo,
+    issueDate,
+    description,
+    certificateUrl,
+  } = certificate;
 
   return (
     <article className="certificate-card">
       <div className="certificate-card__body">
         <div className="certificate-card__meta">
-          <span className="certificate-organization">{organization}</span>
+          <div className="certificate-organization">
+            {organizationLogo && (
+              <img
+                className="certificate-organization-logo"
+                src={organizationLogo}
+                alt={`${organization} logo`}
+                decoding="async"
+              />
+            )}
+            <span>{organization}</span>
+          </div>
           {issueDate && <span className="certificate-date">{issueDate}</span>}
         </div>
 
@@ -16,14 +32,14 @@ export default function CertificateCard({ certificate, onView }) {
 
       {certificateUrl && (
         <div className="certificate-card__footer">
-          <button
-            type="button"
-            className="certificate-view-link"
-            aria-haspopup="dialog"
-            onClick={onView}
+          <a
+            className="text-link certificate-view-link"
+            href={certificateUrl}
+            target="_blank"
+            rel="noopener noreferrer"
           >
-            View Certificate
-          </button>
+            View certificate
+          </a>
         </div>
       )}
     </article>

@@ -1,16 +1,16 @@
 import AboutHeader from "./AboutHeader";
 import AboutIntroduction from "./AboutIntroduction";
-import ProfessionalCard from "./ProfessionalCard";
 import WorkApproach from "./WorkApproach";
 import "./about.css";
 
 const About = () => {
   return (
     <section id="about" className="about-section">
-      <div className="about-container">
-        <AboutHeader />
-        <AboutIntroduction />
-        <ProfessionalCard />
+      <div className="container">
+        <div className="about-layout">
+          <AboutHeader />
+          <AboutIntroduction />
+        </div>
         <WorkApproach />
       </div>
     </section>

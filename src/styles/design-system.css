@@ -1,0 +1,92 @@
+/* =================================
+   PORTFOLIO DESIGN SYSTEM
+   Shared tokens, container and base helpers.
+================================= */
+
+:root {
+  /* Color */
+  --color-ink: #172B3A;
+  --color-body: #4A5D6B;
+  --color-muted: #5F707C;
+  --color-aqua: #85CED1;
+  --color-aqua-strong: #2F8F94;
+  --color-aqua-text: #1F747A;
+  --color-bg: #FFFFFF;
+  --color-surface: #F5F8F8;
+  --color-border: #E2EAEC;
+  --color-control-border: #7C8F9A;
+
+  /* Typography */
+  --font-sans: "Inter", sans-serif;
+  --text-heading-section: 2.25rem; /* 36px */
+  --text-heading-section-mobile: 1.75rem; /* 28px */
+  --text-subheading: 1.25rem; /* 20px */
+  --text-body: 1rem; /* 16px */
+  --text-secondary: 0.875rem; /* 14px */
+  --text-label: 0.75rem; /* 12px */
+  --leading-heading: 1.1;
+  --leading-body: 1.65;
+  --weight-heading: 700;
+  --weight-title: 600;
+  --weight-body: 400;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-card: 12px;
+  --radius-panel: 16px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-card-hover: 0 4px 12px rgb(23 43 58 / 0.08);
+  --shadow-modal: 0 20px 48px rgb(23 43 58 / 0.18);
+
+  /* Spacing & layout */
+  --section-space: 96px;
+  --section-space-mobile: 64px;
+  --container-max: 1120px;
+  --container-gutter: 24px;
+  --container-gutter-mobile: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-body);
+  background: var(--color-bg);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--color-ink);
+}
+
+/* Shared content container. Each section owns its own instance. */
+.container {
+  width: min(var(--container-max), calc(100% - (var(--container-gutter) * 2)));
+  margin-inline: auto;
+}
+
+@media (max-width: 640px) {
+  .container {
+    width: calc(100% - (var(--container-gutter-mobile) * 2));
+  }
+}
+
+/* Shared inline text link treatment for light surfaces. */
+.text-link {
+  color: var(--color-aqua-text);
+  font-size: var(--text-secondary);
+  font-weight: var(--weight-title);
+  line-height: 1.4;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.text-link:hover {
+  color: var(--color-ink);
+}

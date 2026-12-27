@@ -1,5 +1,6 @@
-import certificatePlaceholder01 from "../../../assets/certificates/certificate-placeholder-01.pdf";
-import certificatePlaceholder02 from "../../../assets/certificates/certificate-placeholder-02.pdf";
+import certificatePlaceholder01 from "../../../assets/certificates/khatoon eiad badrea Certificate.pdf";
+import certificatePlaceholder02 from "../../../assets/certificates/khatoon eiad badrea Certificate2.pdf";
+import focalLogo from "../../../assets/images/focal x.png";
 
 // Placeholder entries — replace with your actual certificates.
 // To use your original PDF files:
@@ -10,20 +11,22 @@ import certificatePlaceholder02 from "../../../assets/certificates/certificate-p
 export const certificates = [
   {
     id: "certificate-01",
-    title: "Certificate Title One",
-    organization: "Issuing Organization",
-    issueDate: "Year",
+    title: "Web Development – Back-end Level 1",
+    organization: "Focal X",
+    issueDate: "2024",
+    organizationLogo: focalLogo,
     description:
-      "A short placeholder description for the first certificate. Replace it with a brief summary of the program, course, or achievement.",
+      "Successfully completed a four-month Back-end Development internship program at Focal X, earning passing grades",
     certificateUrl: certificatePlaceholder01,
   },
   {
     id: "certificate-02",
-    title: "Certificate Title Two",
-    organization: "Issuing Organization",
-    issueDate: "Year",
+    title: "Web Development – Back-end Level 2",
+    organization: "Focal X",
+    issueDate: "2025",
+    organizationLogo: focalLogo,
     description:
-      "A short placeholder description for the second certificate. Replace it with a brief summary of the program, course, or achievement.",
+      "Completed advanced coursework in back-end development, focusing on server-side programming and database management",
     certificateUrl: certificatePlaceholder02,
   },
 ];

@@ -1,7 +1,4 @@
-
 export const aboutContent = {
-  eyebrow:"",
-
   title: {
     first: "More Than",
     second: "Just Code."
@@ -18,16 +15,6 @@ export const aboutContent = {
       text: "I enjoy turning complex ideas into structured, maintainable solutions, while paying attention to the details that make digital experiences functional, intuitive, and meaningful."
     }
   ],
-
-  professional: {
-    role: "Software Engineer",
-    focus: ["Backend Development", "Frontend Development"],
-    education: "Software Engineering & Information Systems",
-    university: "Tishreen University",
-    approach: "Full-Stack Perspective",
-    philosophy:
-      "Good code solves problems. Great experiences make solutions matter."
-  },
 
   workflow: [
     {

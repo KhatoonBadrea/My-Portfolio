@@ -1,10 +1,10 @@
 export default function BackendCaseCard({ project, onOpen }) {
   return (
-    <article className="backend-case-card">
-      <span className="backend-case-number">CASE STUDY {project.number}</span>
+    <article  data-no-trail className="backend-case-card">
+      {/* <span className="backend-case-number">Case study {project.number}</span> */}
       <h4 className="backend-case-title">{project.title}</h4>
       <p className="backend-case-summary">{project.summary}</p>
-      <span className="backend-case-cue" aria-hidden="true">
+      <span className="text-link backend-case-cue" aria-hidden="true">
         View case study
       </span>
       <button

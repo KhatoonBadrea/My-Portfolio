@@ -1,29 +1,33 @@
-
 import { aboutContent } from "./about.data";
 
 const WorkApproach = () => {
   return (
     <div className="work-approach">
-      <div className="work-approach__heading">
-        <span data-no-trail>MY APPROACH</span>
-        <p data-no-trail>How I turn ideas into meaningful solutions.</p>
-      </div>
+      <h3 className="work-approach__title" data-no-trail data-aos="fade-up">
+        How I turn ideas into meaningful solutions.
+      </h3>
 
-      <div  className="work-approach__grid">
-        {aboutContent.workflow.map((item) => (
-          <article data-no-trail className="approach-card" key={item.number}>
-            <span data-no-trail className="approach-card__number">
+      <div className="work-approach__grid">
+        {aboutContent.workflow.map((item, index) => (
+          <article
+            className="approach-step"
+            key={item.number}
+            data-aos="fade-up"
+            data-aos-delay={index > 0 ? index * 100 : undefined}
+          >
+            {/* <span className="approach-step__number" data-no-trail>
               {item.number}
-            </span>
+            </span> */}
 
-            <h3 data-no-trail>{item.title}</h3>
-            <span  data-no-trail className="approach-card__subtitle">
+            <h4 data-no-trail>{item.title}</h4>
+
+            <span className="approach-step__subtitle" data-no-trail>
               {item.subtitle}
             </span>
 
-            <p data-no-trail>{item.description}</p>
+            <span className="approach-step__accent" aria-hidden="true" />
 
-            <span data-no-trail className="approach-card__arrow">↗</span>
+            <p data-no-trail>{item.description}</p>
           </article>
         ))}
       </div>

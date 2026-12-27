@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export default function ExperienceItem({ entry }) {
+export default function ExperienceItem({ entry, index = 0 }) {
   const {
     position,
     organization,
@@ -15,7 +15,11 @@ export default function ExperienceItem({ entry }) {
   const period = [startDate, endDate].filter(Boolean).join(" – ");
 
   return (
-    <li className="experience-item">
+    <li
+      className="experience-item"
+      data-aos="fade-up"
+      data-aos-delay={index > 0 ? index * 100 : undefined}
+    >
       <span className="experience-marker" aria-hidden="true" />
 
       <article className="experience-card">
@@ -24,7 +28,7 @@ export default function ExperienceItem({ entry }) {
           {period && <span className="experience-period">{period}</span>}
         </div>
 
-        <div className="experience-card__heading">
+        <div  data-no-trail className="experience-card__heading">
           {hasLogo && (
             <div className="experience-logo">
               <img

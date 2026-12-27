@@ -119,12 +119,12 @@ export default function CertificateViewer({ certificate, onClose }) {
 
         <footer className="certificate-viewer__footer">
           <a
-            className="certificate-viewer__open"
+            className="text-link certificate-viewer__open"
             href={certificateUrl}
             target="_blank"
             rel="noreferrer"
           >
-            {isPdf ? "Open PDF in New Tab" : "Open Image in New Tab"}
+            {isPdf ? "Open PDF in new tab" : "Open image in new tab"}
           </a>
         </footer>
       </section>

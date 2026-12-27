@@ -1,7 +1,7 @@
 export const backendProjects = [
   {
     id: "restaurant-reservation",
-    number: "01",
+    // number: "01",
     category: "BACKEND · TEAM PROJECT",
     title: "Restaurant Reservation System",
     summary:
@@ -59,7 +59,7 @@ export const backendProjects = [
 
   {
     id: "hotel-management",
-    number: "02",
+    // number: "02",
     category: "BACKEND · TEAM PROJECT",
     title: "Hotel Management System",
     summary:
@@ -114,7 +114,7 @@ export const backendProjects = [
   },
   {
     id: "air-ticket-booking",
-    number: "03",
+    // number: "03",
     category: "BACKEND · PHP / LARAVEL",
     title: "Air Ticket Booking System",
     summary:

@@ -25,7 +25,7 @@ export default function CaseStudyModal({ project, onClose }) {
   }, [onClose]);
 
   return (
-    <div
+    <div  data-no-trail
       className="case-modal-backdrop"
       role="presentation"
       onMouseDown={(event) => {
@@ -39,7 +39,7 @@ export default function CaseStudyModal({ project, onClose }) {
         aria-labelledby="case-modal-title"
       >
         <div className="case-modal-topbar">
-          <span>PROJECT CASE STUDY <i> / </i> {project.number}</span>
+          <span>Project case study <i> / </i> {project.number}</span>
           <button type="button" className="case-modal-close" onClick={onClose} aria-label="Close case study">
             <CloseIcon />
           </button>
@@ -47,12 +47,12 @@ export default function CaseStudyModal({ project, onClose }) {
 
         <div className="case-modal-scroll">
           <header className="case-modal-header">
-            <span className="case-modal-eyebrow">BACKEND DEVELOPMENT · TEAM PROJECT</span>
+            <span className="case-modal-eyebrow">Backend development · Team project</span>
             <h2 id="case-modal-title">{project.title}</h2>
             <p>{project.overview}</p>
             <div className="case-modal-header-meta">
-              <span><small>PROJECT TYPE</small>{project.role}</span>
-              <span><small>TECHNOLOGY</small>PHP · Laravel · MySQL</span>
+              <span><small>Project type</small>{project.role}</span>
+              <span><small>Technology</small>PHP · Laravel · MySQL</span>
             </div>
           </header>
 
@@ -113,7 +113,12 @@ export default function CaseStudyModal({ project, onClose }) {
 
             <div className="case-modal-footer">
               <p>{project.note}</p>
-              <a href={project.links.github} target="_blank" rel="noreferrer">
+              <a
+                className="text-link"
+                href={project.links.github}
+                target="_blank"
+                rel="noreferrer"
+              >
                 View repository <span aria-hidden="true">↗</span>
               </a>
             </div>

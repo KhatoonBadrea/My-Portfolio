@@ -1,42 +1,33 @@
-import { useCallback, useState } from "react";
 import CertificateCard from "./CertificateCard";
-import CertificateViewer from "./CertificateViewer";
 import { certificates } from "./certificates.data";
 import "./certificates.css";
 
 export default function Certificates() {
-  const [activeCertificate, setActiveCertificate] = useState(null);
-
-  const handleClose = useCallback(() => setActiveCertificate(null), []);
-
   return (
     <section
       id="certificates"
       className="certificates-section"
       aria-labelledby="certificates-title"
     >
-      <div className="certificates-container">
-        <header className="certificates-header">
-          <h2 id="certificates-title">Certificates</h2>
+      <div className="container">
+        <header className="certificates-header" data-aos="fade-up">
+          <h2   id="certificates-title">Certificates</h2>
         </header>
 
-        <div className="certificates-grid">
-          {certificates.map((certificate) => (
-            <CertificateCard
+        <div  data-no-trail className="certificates-grid">
+          {certificates.map((certificate, index) => (
+            <div
               key={certificate.id}
-              certificate={certificate}
-              onView={() => setActiveCertificate(certificate)}
-            />
+              className="certificate-reveal"
+              data-aos="fade-up"
+              data-aos-delay={index > 0 ? index * 100 : undefined}
+            >
+              <CertificateCard certificate={certificate} />
+            </div>
           ))}
         </div>
       </div>
 
-      {activeCertificate && (
-        <CertificateViewer
-          certificate={activeCertificate}
-          onClose={handleClose}
-        />
-      )}
     </section>
   );
 }

@@ -1,10 +1,11 @@
 @import "tailwindcss";
+@import "./styles/design-system.css";
 @import "./styles/animations.css";
 
 :root {
-  font-family: "Inter", sans-serif;
-  color: #172B3A;
-  background: #FFFFFF;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: var(--color-bg);
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -20,9 +21,11 @@ body {
   min-height: 100vh;
 }
 
+
 button,
 a {
   -webkit-tap-highlight-color: transparent;
+  text-decoration: none;
 }
 
 @media (prefers-reduced-motion: reduce) {

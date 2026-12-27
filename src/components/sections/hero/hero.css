@@ -1,0 +1,22 @@
+/* Hero layout alignment with the shared container.
+   The portrait, beam and circuit artwork keep their original sizing rules. */
+
+@media (max-width: 640px) {
+  .hero-visual-wrap {
+    width: 100%;
+    max-width: calc(100vw - 48px);
+    margin-inline: auto;
+  }
+}
+
+/* Preserve the desktop visual column size while aligning the copy to the
+   shared 1120px container. The visual column may extend to the right edge
+   of the container's original composition on wide screens. */
+@media (min-width: 1168px) {
+  .hero-grid {
+    grid-template-columns:
+      minmax(540px, 1fr)
+      clamp(540px, calc((100vw - 88px) / 2), 596px);
+    column-gap: 40px;
+  }
+}

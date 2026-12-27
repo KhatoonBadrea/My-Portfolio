@@ -29,11 +29,16 @@ const icons = {
   ),
 };
 
-export default function SkillCategoryRow({ category }) {
+export default function SkillCategoryRow({ category, index = 0 }) {
   const { id, title, description, icon } = category;
 
   return (
-    <li className="skill-row" data-skill-category={id}>
+    <li
+      className="skill-row"
+      data-skill-category={id}
+      data-aos="fade-up"
+      data-aos-delay={index > 0 ? index * 100 : undefined}
+    >
       <div className="skill-row__identity">
         <span className="skill-row__icon" aria-hidden="true">
           <svg

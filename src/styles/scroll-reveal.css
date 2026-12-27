@@ -1,0 +1,41 @@
+/* =================================
+   AOS SCROLL REVEAL
+   Restrained fade-up / fade motion built on AOS.
+================================= */
+
+/* Keep content visible before initialization and as a no-JS fallback. */
+html:not(.aos-ready) [data-aos] {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+/* Snap AOS's initial hidden state into place without an exit transition. */
+html.aos-preload [data-aos] {
+  transition: none !important;
+}
+
+/* Short vertical travel instead of AOS's default 100px fade-up distance. */
+[data-aos][data-aos="fade-up"] {
+  transform: translate3d(0, 20px, 0);
+}
+
+[data-aos][data-aos="fade"] {
+  transform: none;
+}
+
+@media (max-width: 640px) {
+  [data-aos][data-aos="fade-up"] {
+    transform: translate3d(0, 16px, 0);
+  }
+}
+
+/* Respect reduced motion immediately, even if preference changes after load. */
+@media (prefers-reduced-motion: reduce) {
+  [data-aos],
+  [data-aos].aos-animate {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

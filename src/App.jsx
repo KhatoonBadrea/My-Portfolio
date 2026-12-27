@@ -9,7 +9,11 @@ import Certificates from "./components/sections/Certificates/Certificates";
 import Recommendations from "./components/sections/Recommendations/Recommendations";
 import Contact from "./components/sections/Contact/Contact";
 import Footer from "./components/layout/Footer/Footer";
+import useScrollReveal from "./hooks/useScrollReveal";
+
 export default function App() {
+  useScrollReveal();
+
   return (
     <>
       <Navbar />

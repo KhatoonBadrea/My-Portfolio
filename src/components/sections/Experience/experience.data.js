@@ -10,8 +10,8 @@ export const experienceEntries = [
     position: "Backend Developer Intern",
     organization: "Focal X",
     employmentType: "Internship",
-    startDate: "February 2024",
-    endDate: "June 2024",
+    startDate: "2024",
+    endDate: "2025",
     description:
       "Completed a Backend Development internship at Focal X, gaining practical experience in backend development and software engineering.",
     logo: null,
@@ -21,9 +21,8 @@ export const experienceEntries = [
     position: "Backend Instructor – Volunteer",
     organization: "Code Crafte Initiative",
     employmentType: "Volunteer",
-    // Placeholder dates — replace these once the actual dates are confirmed.
-    startDate: "Dates to be confirmed",
-    endDate: "",
+    startDate: "2024",
+    endDate: "2025",
     description:
       "Volunteered as a Backend instructor, delivering a Backend development course and helping learners develop their technical knowledge and practical skills.",
     logo: null,

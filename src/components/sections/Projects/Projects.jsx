@@ -10,36 +10,41 @@ export default function Projects() {
 
   return (
     <section id="projects" className="projects-section">
-      <div className="projects-container">
-        <div className="projects-heading">
+      <div className="container">
+        <div className="projects-heading" data-aos="fade-up">
           <span className="projects-eyebrow">
             <span className="projects-eyebrow-line" />
-            SELECTED WORK
+            Selected work
           </span>
-          <h2>
+          <h2  data-no-trail>
             Projects built with <span>purpose.</span>
           </h2>
-          <p>
+          <p  data-no-trail>
             A closer look at the problems I worked on, the systems behind them,
             and the solutions they deliver.
           </p>
         </div>
 
-        <div className="projects-category-heading">
+        <div className="projects-category-heading" data-aos="fade-up">
           <div>
-            <span className="projects-category-index">01</span>
-            <h3>Backend Case Studies</h3>
+            <span className="projects-category-index"></span>
+            <h3>Backend <span>Case Studies</span></h3>
           </div>
-          <span className="projects-category-note">SYSTEMS · LOGIC · ARCHITECTURE</span>
         </div>
 
         <div className="backend-projects-grid">
-          {backendProjects.map((project) => (
-            <BackendCaseCard
+          {backendProjects.map((project, index) => (
+            <div
               key={project.id}
-              project={project}
-              onOpen={() => setActiveProject(project)}
-            />
+              className="backend-case-reveal"
+              data-aos="fade-up"
+              data-aos-delay={index > 0 ? index * 100 : undefined}
+            >
+              <BackendCaseCard
+                project={project}
+                onOpen={() => setActiveProject(project)}
+              />
+            </div>
           ))}
         </div>
 

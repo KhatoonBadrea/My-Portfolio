@@ -1,38 +1,50 @@
 // Editable contact details.
-// Replace these placeholder values with your own details.
 // - email: enter only the email address (the mailto: prefix is added below)
 // - github / linkedin: enter the full profile URL
+// - whatsapp: replace YOUR_WHATSAPP_NUMBER with the full international
+//   number in digits only (no +, spaces, or dashes), e.g. "15551234567".
 export const contactDetails = {
-  email: "hello@example.com",
-  github: "https://github.com/your-username",
-  linkedin: "https://www.linkedin.com/in/your-profile",
+  email: "khatoonbadrea11@gmail.com",
+  github: "https://github.com/KhatoonBadrea",
+  linkedin: "https://linkedin.com/in/khatoonbadrea",
+  whatsapp: "963932944920",
 };
 
-const displayUrl = (url) =>
-  url.replace(/^https?:\/\/(www\.)?/i, "").replace(/\/$/, "");
-
 export const emailHref = `mailto:${contactDetails.email}`;
+
+const whatsappNumber = contactDetails.whatsapp.replace(/\D/g, "");
+
+export const whatsappHref = `https://wa.me/${
+  whatsappNumber || "YOUR_WHATSAPP_NUMBER"
+}`;
 
 export const contactLinks = [
   {
     id: "email",
     label: "Email",
-    value: contactDetails.email,
+    value: "Send a message",
     href: emailHref,
     external: false,
   },
   {
     id: "github",
     label: "GitHub",
-    value: displayUrl(contactDetails.github),
+    value: "View profile",
     href: contactDetails.github,
     external: true,
   },
   {
     id: "linkedin",
     label: "LinkedIn",
-    value: displayUrl(contactDetails.linkedin),
+    value: "View profile",
     href: contactDetails.linkedin,
+    external: true,
+  },
+  {
+    id: "whatsapp",
+    label: "WhatsApp",
+    value: "Start a chat",
+    href: whatsappHref,
     external: true,
   },
 ];

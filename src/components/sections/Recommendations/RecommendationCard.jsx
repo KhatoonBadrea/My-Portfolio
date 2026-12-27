@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState } from "react";
+import { useState } from "react";
 
 function getInitials(name = "") {
   return (
@@ -14,7 +14,6 @@ function getInitials(name = "") {
 
 export default function RecommendationCard({ recommendation }) {
   const {
-    id,
     message,
     companyName,
     companyLogo,
@@ -22,98 +21,13 @@ export default function RecommendationCard({ recommendation }) {
     authorPosition,
   } = recommendation;
 
-  const messageId = `${id}-message`;
-  const messageRef = useRef(null);
-  const clipRef = useRef(null);
-  const collapsedHeightRef = useRef(null);
-
-  const [open, setOpen] = useState(false);
-  const [clamped, setClamped] = useState(true);
-  const [canToggle, setCanToggle] = useState(false);
   const [failedLogo, setFailedLogo] = useState(null);
-
-  // Keeps the clip height in sync with the message so expand/collapse can be
-  // animated with a simple CSS max-height transition, including on resize.
-  useLayoutEffect(() => {
-    const messageEl = messageRef.current;
-    const clipEl = clipRef.current;
-    if (!messageEl || !clipEl) return;
-
-    const syncHeight = () => {
-      if (clamped) {
-        const height = messageEl.getBoundingClientRect().height;
-        collapsedHeightRef.current = height;
-        clipEl.style.maxHeight = `${height}px`;
-        setCanToggle(messageEl.scrollHeight > messageEl.clientHeight + 1);
-      } else if (open) {
-        clipEl.style.maxHeight = `${Math.ceil(
-          messageEl.getBoundingClientRect().height,
-        )}px`;
-      } else if (collapsedHeightRef.current != null) {
-        clipEl.style.maxHeight = `${collapsedHeightRef.current}px`;
-      }
-    };
-
-    syncHeight();
-
-    const observer = new ResizeObserver(syncHeight);
-    observer.observe(messageEl);
-    return () => observer.disconnect();
-  }, [clamped, open]);
-
-  const handleToggle = () => {
-    if (open) {
-      setOpen(false);
-      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        setClamped(true);
-      }
-      return;
-    }
-
-    setClamped(false);
-    setOpen(true);
-  };
-
-  const handleTransitionEnd = (event) => {
-    if (
-      event.target !== clipRef.current ||
-      event.propertyName !== "max-height"
-    ) {
-      return;
-    }
-    if (!open) setClamped(true);
-  };
-
   const hasLogo = Boolean(companyLogo) && failedLogo !== companyLogo;
 
   return (
-    <article className="recommendation-card">
+    <article data-no-trail className="recommendation-card">
       <div className="rc-body">
-        <div
-          ref={clipRef}
-          className="rc-message-clip"
-          onTransitionEnd={handleTransitionEnd}
-        >
-          <p
-            ref={messageRef}
-            id={messageId}
-            className={`rc-message${clamped ? " is-clamped" : ""}`}
-          >
-            {message}
-          </p>
-        </div>
-
-        {canToggle && (
-          <button
-            type="button"
-            className="rc-toggle"
-            aria-expanded={open}
-            aria-controls={messageId}
-            onClick={handleToggle}
-          >
-            {open ? "See less" : "See more"}
-          </button>
-        )}
+        <p className="rc-message">{message}</p>
       </div>
 
       <footer className="rc-company">

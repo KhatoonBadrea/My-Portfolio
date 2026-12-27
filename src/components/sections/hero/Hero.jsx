@@ -1,5 +1,6 @@
 import HeroContent from './HeroContent'
 import HeroVisual from './HeroVisual'
+import './hero.css'
 
 export default function Hero() {
   return (
@@ -16,11 +17,11 @@ export default function Hero() {
           WebkitMaskImage: 'linear-gradient(to bottom, #000 80%, transparent 100%)',
         }}
       />
-      <div className="relative mx-auto grid w-full max-w-7xl flex-1 items-center gap-10 px-6 pt-28 pb-12 md:grid-cols-2 md:pt-28 md:pb-14 lg:pt-32 lg:pb-16">
-        <div className="order-2 md:order-1">
+      <div className="container hero-grid relative grid flex-1 items-center gap-10 pb-12 pt-28 md:grid-cols-2 md:pb-14 md:pt-28 lg:pb-16 lg:pt-32">
+        <div className="order-2 min-w-0 md:order-1">
           <HeroContent />
         </div>
-        <div className="order-1 md:order-2">
+        <div className="hero-visual-wrap order-1 min-w-0 md:order-2">
           <HeroVisual />
         </div>
       </div>
