@@ -1,7 +1,6 @@
 const STATS = [
   { value: '3+', label: 'Years experience' },
   { value: '8+', label: 'Projects' },
-  { value: 'B.Sc.', label: 'Software Engineering' },
 ]
 export default function HeroStats() {
   return (
