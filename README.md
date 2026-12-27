@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="[LIVE_DEMO_URL]">Live Portfolio</a> ·
+  <a href="https://khatoon-badrea.pages.dev/">Live Portfolio</a> ·
   <a href="https://github.com/KhatoonBadrea">GitHub</a> ·
   <a href="https://www.linkedin.com/in/khatoonbadrea/">LinkedIn</a>
 </p>
